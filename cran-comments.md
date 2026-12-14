@@ -27,6 +27,7 @@ the errors it was written to detect.
 
 ## Test environments
 
+* local: Windows 11 x64, R 4.6.2
 * local: Windows 11 x64, R 4.4.2, with 'glmnet' 5.2 and with 'glmnet' 4.1-9
 * GitHub Actions: ubuntu-latest (R devel, release, oldrel-1),
   windows-latest (R release), macos-latest (R release)
@@ -35,10 +36,10 @@ the errors it was written to detect.
 
 ## R CMD check results
 
-GitHub Actions and win-builder (R-devel and R-release): 0 errors |
-0 warnings | 0 notes.
+Local (R 4.6.2), GitHub Actions and win-builder (R-devel and R-release):
+0 errors | 0 warnings | 0 notes.
 
-Local (Windows): 0 errors | 0 warnings | 1 note. The note is "unable to
+Local (R 4.4.2): 0 errors | 0 warnings | 1 note. The note is "unable to
 verify current time", a known local-clock check artifact that is
 unrelated to the package.
 
