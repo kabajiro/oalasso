@@ -1,5 +1,20 @@
 # Changelog
 
+## oalasso 1.0.1
+
+- This release changes one test. The package code and its results are
+  the same as in 1.0.0.
+- The test that compares the weighted absolute mean difference (wAMD)
+  path of [`oal()`](https://kabajiro.github.io/oalasso/reference/oal.md)
+  with the in-test reimplementation of the rejoinder recipe now uses a
+  relative tolerance of 1e-6 instead of 1e-8. ‘glmnet’ stops at its
+  default convergence threshold (`thresh = 1e-7`), so the two
+  implementations can differ by more than 1e-8 when their inputs differ
+  only by floating-point rounding. Under BLIS, an alternative
+  implementation of the basic linear algebra subprograms (BLAS), the
+  wAMD at one grid point differed by about 4e-8, and the test failed in
+  the CRAN additional checks.
+
 ## oalasso 1.0.0
 
 CRAN release: 2026-07-21

@@ -241,26 +241,26 @@ w <- oal_weight(fit)          # = weightit(..., ps = fit$ps, estimand = "ATE")
 summary(w)
 #>                   Summary of weights
 #> 
-#> - Weight ranges:
+#> ─ Weight ranges:
 #> 
 #>           Min                                  Max
-#> treated 1.172 |---------------------------| 40.071
-#> control 1.01  |-|                            4.743
+#> Treated 1.172 ╞═══════════════════════════╡ 40.071
+#> Control 1.01  ╞═╡                            4.743
 #> 
-#> - Units with the 5 most extreme weights by group:
+#> ─ Units with the 5 most extreme weights by group:
 #>                                                 
 #>            NSW68  NSW116   NSW10  NSW137  NSW124
-#>  treated  13.543  15.986  23.295  23.385  40.071
+#>  Treated  13.543  15.986  23.295  23.385  40.071
 #>          PSID412 PSID388 PSID196 PSID226 PSID118
-#>  control   4.029   4.059   4.239   4.522   4.743
+#>  Control   4.029   4.059   4.239   4.522   4.743
 #> 
-#> - Weight statistics:
+#> ─ Weight statistics:
 #> 
 #>         Coef of Var   MAD Entropy # Zeros
-#> treated       1.478 0.807   0.534       0
-#> control       0.552 0.391   0.118       0
+#> Treated       1.478 0.807   0.534       0
+#> Control       0.552 0.391   0.118       0
 #> 
-#> - Effective Sample Sizes:
+#> ─ Effective Sample Sizes:
 #> 
 #>            Control Treated
 #> Unweighted  429.    185.  
@@ -410,7 +410,7 @@ cobalt::bal.tab(fit)
 plot(fit, type = "balance")
 #> Warning in cobalt::love.plot(x = cobalt::bal.tab(x = structure(list(ps = c(NSW1 = 0.638720962917443, : Standardized mean differences and raw mean differences are present in the same
 #> plot. Use the `stars` argument to distinguish between them and appropriately
-#> label the x-axis. See `love.plot()` for details.
+#> label the x-axis. See ?love.plot (`?cobalt::love.plot()`) for details.
 ```
 
 ![](oalasso_files/figure-html/unnamed-chunk-11-1.png)

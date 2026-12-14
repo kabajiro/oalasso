@@ -116,7 +116,7 @@ package:
 > *(when `method = "goal"` is used)*
 
 > Kabata, D. (2026). oalasso: Outcome-Adaptive Lasso Propensity Scores.
-> R package version 1.0.0. <https://CRAN.R-project.org/package=oalasso>
+> R package version 1.0.1. <https://CRAN.R-project.org/package=oalasso>
 > (see `citation("oalasso")`)
 
 ``` bibtex
