@@ -28,11 +28,13 @@ the errors it was written to detect.
 ## Test environments
 
 * local: Windows 11 x64, R 4.4.2, with 'glmnet' 5.2 and with 'glmnet' 4.1-9
+* GitHub Actions: ubuntu-latest (R devel, release, oldrel-1),
+  windows-latest (R release), macos-latest (R release)
 * win-builder: R Under development (unstable) (2026-12-12 r91071 ucrt)
 
 ## R CMD check results
 
-win-builder (R-devel): 0 errors | 0 warnings | 0 notes.
+GitHub Actions and win-builder (R-devel): 0 errors | 0 warnings | 0 notes.
 
 Local (Windows): 0 errors | 0 warnings | 1 note. The note is "unable to
 verify current time", a known local-clock check artifact that is
