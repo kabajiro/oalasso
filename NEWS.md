@@ -1,3 +1,8 @@
+# oalasso 1.0.1
+
+* This release changes one test. The package code and its results are the same as in 1.0.0.
+* The test that compares the weighted absolute mean difference (wAMD) path of `oal()` with the in-test reimplementation of the rejoinder recipe now uses a relative tolerance of 1e-6 instead of 1e-8. 'glmnet' stops at its default convergence threshold (`thresh = 1e-7`), so the two implementations can differ by more than 1e-8 when their inputs differ only by floating-point rounding. Under BLIS, an alternative implementation of the basic linear algebra subprograms (BLAS), the wAMD at one grid point differed by about 4e-8, and the test failed in the CRAN additional checks.
+
 # oalasso 1.0.0
 
 Initial release, implementing the outcome-adaptive lasso of Shortreed & Ertefaie (2017), *Biometrics* 73(4):1111–1122, doi:10.1111/biom.12679, and the generalized outcome-adaptive lasso (GOAL) of Baldé, Yang & Lefebvre (2023), *Biometrics* 79(1):514–520, doi:10.1111/biom.13683.

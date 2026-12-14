@@ -1,7 +1,7 @@
 # G.3 -- numerical equivalence against the in-test reimplementation of the
 # rejoinder recipe (helper-rejoinder.R): same standardized X, same OLS
-# betas, same S&E grid => identical selected lambda/gamma, identical
-# selected set, identical PS and wAMD path.
+# betas, same S&E grid => same selected lambda/gamma, same selected set,
+# and the same PS and wAMD path up to the convergence tolerance of glmnet.
 
 test_that("oal() with all defaults reproduces the rejoinder recipe", {
   d <- make_oal_data()
@@ -12,8 +12,14 @@ test_that("oal() with all defaults reproduces the rejoinder recipe", {
   expect_equal(fit$outcome.coef[names(ref$betaXY)], ref$betaXY,
                tolerance = 1e-12)
 
-  # identical wAMD over the whole grid, in grid order
-  expect_equal(fit$path$wamd, ref$wamd, tolerance = 1e-8) # cross-BLAS headroom
+  # same wAMD over the whole grid, in grid order. glmnet stops at its default
+  # convergence threshold (thresh = 1e-7), so the wAMD at a grid point can
+  # move by about 5e-8 (relative) when the inputs differ only by
+  # floating-point rounding, as happens between BLAS implementations.
+  # Omitting either factor of the penalty-scale constant shifts the wAMD by
+  # 1e-3 or more at seven or more of the nine grid points of this fixture,
+  # far above the tolerance used here.
+  expect_equal(fit$path$wamd, ref$wamd, tolerance = 1e-6)
 
   # Selection equivalence -- robust to numerical near-ties across BLAS
   # builds: the fixture grid contains points whose wAMD values differ only

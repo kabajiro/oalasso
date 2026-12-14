@@ -53,7 +53,7 @@ If you use `oalasso`, please cite the methods it implements, and the package:
 
 > Baldé, I., Yang, Y. A., & Lefebvre, G. (2023). Reader reaction to "Outcome-adaptive lasso: Variable selection for causal inference" by Shortreed and Ertefaie (2017). *Biometrics*, 79(1), 514–520. doi:[10.1111/biom.13683](https://doi.org/10.1111/biom.13683) *(when `method = "goal"` is used)*
 
-> Kabata, D. (2026). oalasso: Outcome-Adaptive Lasso Propensity Scores. R package version 1.0.0. https://CRAN.R-project.org/package=oalasso (see `citation("oalasso")`)
+> Kabata, D. (2026). oalasso: Outcome-Adaptive Lasso Propensity Scores. R package version 1.0.1. https://CRAN.R-project.org/package=oalasso (see `citation("oalasso")`)
 
 ```bibtex
 @article{shortreed2017outcome,
