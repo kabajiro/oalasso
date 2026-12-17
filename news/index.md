@@ -2,6 +2,8 @@
 
 ## oalasso 1.0.1
 
+CRAN release: 2026-12-15
+
 - This release changes one test. The package code and its results are
   the same as in 1.0.0.
 - The test that compares the weighted absolute mean difference (wAMD)
